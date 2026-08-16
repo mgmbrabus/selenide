@@ -21,8 +21,6 @@ public class CardDeliveryTest {
 
     @BeforeEach
     void setUp() {
-        Configuration.browser = "chrome";
-        Configuration.headless = true;
         Configuration.baseUrl = "http://localhost:9999";
     }
 
